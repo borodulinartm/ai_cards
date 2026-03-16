@@ -6,9 +6,20 @@ import com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerIntercept
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
+/**
+ * MyBatis Plus configuration
+ *
+ * @author Borodulin Artem
+ * @since 2026-03-16
+ */
 @Configuration
 public class MybatisPlusConfig {
 
+    /**
+     * Creates MyBatis Plus interceptor with pagination support
+     *
+     * @return MybatisPlusInterceptor instance
+     */
     @Bean
     public MybatisPlusInterceptor mybatisPlusInterceptor() {
         MybatisPlusInterceptor interceptor = new MybatisPlusInterceptor();
